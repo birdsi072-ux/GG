@@ -104,9 +104,7 @@ end
 LoadConfig()
 
 local targetItems = {
-    ["World Cup Trophy"] = true,
     ["Kvaratskhelia"] = true,
-    ["Misprint Potion"] = true,
 }
 
 local AutoBuyScarletLoop = Config.AutoBuyScarlet2Min
